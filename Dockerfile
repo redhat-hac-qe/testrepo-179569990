@@ -1,5 +1,5 @@
 # Red Hat Hardened Image — minimal glibc runtime (Project Hummingbird), digest-pinned
-FROM registry.access.redhat.com/hi/core-runtime@sha256:1212c3d1013768783ef9155304156074cda261e4ffb4445fd2925f1a267d8bd7
+FROM registry.access.redhat.com/hi/core-runtime@sha256:c85a214bc9e87666d2b74960d3844135bdeb099b2cbf76b43157a1b2f7687f48
 
 COPY --chmod=755 entrypoint.sh /entrypoint.sh
 
